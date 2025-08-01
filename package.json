@@ -1,0 +1,23 @@
+{
+  "name": "vakilconnect",
+  "version": "1.0.0",
+  "description": "mern project",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": " ",
+    "start": "nodemon index.js"
+  },
+  "author": "Ruchita",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.17.0",
+    "nodemon": "^3.1.7",
+    "vakilconnect": "file:"
+  }
+}
